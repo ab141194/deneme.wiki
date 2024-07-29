@@ -1,0 +1,1 @@
+Burada footer bilgisi varmış.
